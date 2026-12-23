@@ -1,0 +1,14 @@
+{
+  "name": "portail-v2",
+  "version": "2.0.0",
+  "description": "Apple et Deezer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "redis": "^5.12.5"
+  }
+}

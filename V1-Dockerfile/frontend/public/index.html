@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Node.js + Docker : Apple et Deezer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <h1>Portail musical</h1>
+    <p>V2 · Apple et Deezer · Node.js et Docker</p>
+  </header>
+
+  <main class="container">
+    <section class="rss-section">
+      <div class="section-header">
+        <h2>Catalogues musicaux</h2>
+        <span id="compteur" class="badge">Chargement...</span>
+      </div>
+
+      <div class="outils">
+        <label>Source <select id="source"><option>Tous</option><option>Apple</option><option>Deezer</option></select></label>
+        <label><input type="checkbox" id="demo"> Simuler Apple et Deezer hors ligne</label>
+        <button class="btn btn-primary" id="actualiser">Actualiser</button>
+      </div>
+      <div id="etat" aria-live="polite"></div>
+      <div id="grille-chansons" class="music-grid">
+        <p>Récupération du flux JSON en cours...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
